@@ -1,4 +1,4 @@
-QoS or Quality of Service in terms of a MQTT broker means that at certain levels, a message will be delivered no matter how to the client. This is done by looking at the provided ClientId sent by the client itself.
+QoS or Quality of Service in terms of a MQTT broker means that at certain levels, a message will be delivered no matter how to the client. This is done by [looking at the provided ClientId sent by the client](https://github.com/unreal4u/mqtt/wiki/Why-is-the-ClientId-important%3F) itself.
 
 In general terms, a PUBLISH packet being sent from the broker with QoS level
 
