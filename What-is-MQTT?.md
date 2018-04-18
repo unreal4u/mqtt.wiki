@@ -1,6 +1,4 @@
-# What is MQTT?
-
-## Definitions
+# Definitions
 
 MQTT is a Client Server publish/subscribe messaging transport protocol. It is light weight, open, simple, and designed so as to be easy to implement. These
 characteristics make it ideal for use in many situations, including constrained environments such as for communication in Machine to Machine (M2M) and
@@ -19,7 +17,7 @@ The protocol runs over TCP/IP, or over other network protocols that provide orde
 - A small transport overhead and protocol exchanges minimized to reduce network traffic.
 - A mechanism to notify interested parties when an abnormal disconnection occurs.
 
-## Clarifications
+# Clarifications
 
 MQTT works with a Client and Server model, this means that:
 - A Client will connect to a Server (Also known as a broker).
