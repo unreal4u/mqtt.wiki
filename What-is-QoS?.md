@@ -6,4 +6,4 @@ In general terms, a PUBLISH packet being sent from the broker with QoS level
 * 1: is guaranteed to be delivered to a subscribed client. However, if no reception confirmation is sent from the client or received by the broker, the broker may try to send the message again, therefore duplicates may occur.
 * 2: is the most advanced option, a message is guaranteed to reach a subscribed client once and only once.
 
-This library will perform all of this handling automatically for you by using the `[Subscribe->loop()](https://github.com/unreal4u/mqtt/blob/master/examples/d1-subscribeOneTopic.php#L32)` function.
+This library will perform all of this handling automatically for you by using the [`Subscribe->loop()`](https://github.com/unreal4u/mqtt/blob/master/examples/d1-subscribeOneTopic.php#L32) function.
