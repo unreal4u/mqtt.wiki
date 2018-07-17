@@ -7,3 +7,9 @@ In general terms, a PUBLISH packet being sent from the broker with QoS level
 * **2**: is the most advanced option, a message is guaranteed to reach a subscribed client once and only once.
 
 This library will perform all of this handling automatically for you by using the [`Subscribe->loop()`](https://github.com/unreal4u/mqtt/blob/master/examples/d1-subscribeOneTopic.php#L32) function.
+
+# UML Diagram
+
+An image says more than a thousand words, therefor this diagram which should explain pretty much how QoS messaging works:
+
+![UML Activity Diagram of a MQTT Message](https://github.com/unreal4u/mqtt/blob/master/uml-activity-diagram-mqtt-message.png)
