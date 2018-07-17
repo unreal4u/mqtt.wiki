@@ -33,6 +33,12 @@ intermittent connection to the server or while trying to subscribe to multiple t
 - QoS level 2: A publish message must arrive at the server, but exactly one time. The way this is dealt with is to effectively
 start a conversation with the broker in order to assure messages arrive only once.
 
+# UML Diagram
+
+An image says more than a thousand words, therefor this diagram which should explain pretty much how QoS messaging works:
+
+![UML Activity Diagram of a MQTT Message](https://github.com/unreal4u/mqtt/blob/master/uml-activity-diagram-mqtt-message.png)
+
 Little note on retainability: it is possible to indicate to the broker that a message must be retained. This is done by the
 retain bit and has nothing to do with the QoS of the message.  
 A retained message will be shown to every subscribed client + all the new ones that might subscibe to that same topic.
