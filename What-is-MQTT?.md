@@ -41,4 +41,5 @@ An image says more than a thousand words, therefor this diagram which should exp
 
 Little note on retainability: it is possible to indicate to the broker that a message must be retained. This is done by the
 retain bit and has nothing to do with the QoS of the message.  
-A retained message will be shown to every subscribed client + all the new ones that might subscibe to that same topic.
+A retained message will be shown to every subscribed client + all the new ones that might subscibe to that same topic.  
+For more information on this topic, please read the [following wiki article](https://github.com/unreal4u/mqtt/wiki/Difference-between-retain-and-QoS).
